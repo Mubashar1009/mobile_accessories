@@ -215,7 +215,7 @@ export function PDFOrderPreview({ isOpen, setIsOpen }: PDFOrderPreviewProps) {
         pdf.setFontSize(9);
         pdf.setTextColor("#52525b");
         pdf.text("Al-Rehman Mobile Shop", 20, 56);
-        pdf.text("Online Support: wa.me/923056872063", 20, 61);
+        pdf.text("Online Support: wa.me/923074204521", 20, 61);
 
         pdf.text(`Name: ${name || "Guest User"}`, 110, 56);
         pdf.text(`Phone: ${phone || "Not provided"}`, 110, 61);
@@ -328,7 +328,7 @@ export function PDFOrderPreview({ isOpen, setIsOpen }: PDFOrderPreviewProps) {
     const message = `Hello Al-Rehman Mobile Shop! I'd like to place an order:\n\n*Invoice No:* ${invoiceNo}\n*Date:* ${currentDate}\n\n*Customer Details:*\n- Name: ${name || "Not provided"}\n- Phone: ${phone || "Not provided"}\n\n*Items:*\n${itemsSummary}\n\n*Total Amount:* Rs.${totalAmount.toLocaleString()}\n\n_Note: I have downloaded the invoice PDF and will attach it to this chat._`;
 
     const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/923056872063?text=${encodedMessage}`;
+    const whatsappUrl = `https://wa.me/923074204521?text=${encodedMessage}`;
 
     // 3. Open WhatsApp link directly
     window.open(whatsappUrl, "_blank");
@@ -513,7 +513,7 @@ export function PDFOrderPreview({ isOpen, setIsOpen }: PDFOrderPreviewProps) {
                       className="text-xs mt-0.5"
                       style={{ color: "#71717a" }}
                     >
-                      Online Support: wa.me/923056872063
+                      Online Support: wa.me/923074204521
                     </p>
                   </div>
                   <div>
