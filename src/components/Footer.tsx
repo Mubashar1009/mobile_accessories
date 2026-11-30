@@ -108,6 +108,7 @@ export function Footer() {
                   { label: "LCD Panels", href: "/lcd-panels" },
                   { label: "Parts", href: "/parts" },
                   { label: "Cables", href: "/cables" },
+                  { label: "Chargers", href: "/chargers" },
                 ].map((item) => (
                   <Box as="li" key={item.label}>
                     <Link

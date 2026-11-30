@@ -16,5 +16,6 @@ export enum AppRoutes {
   LCD_PANELS = "/lcd-panels",
   PARTS = "/parts",
   CABLES = "/cables",
+  CHARGERS = "/chargers",
 }
 

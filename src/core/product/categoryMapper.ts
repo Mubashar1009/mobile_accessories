@@ -23,6 +23,8 @@ export function matchesCategory(product: Product, slug: string): boolean {
       return text.includes("part") || text.includes("battery replacement") || text.includes("back glass") || text.includes("camera") || text.includes("flex");
     case Category.CABLES:
       return text.includes("cable") || text.includes("wire") || text.includes("usb");
+    case Category.CHARGERS:
+      return text.includes("charger");
     default:
       return false;
   }

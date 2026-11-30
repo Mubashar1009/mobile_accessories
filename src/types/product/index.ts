@@ -21,6 +21,7 @@ export enum Category {
   LCD_PANELS = "lcd-panels",
   PARTS = "parts",
   CABLES = "cables",
+  CHARGERS = "chargers",
 }
 
 export const CATEGORIES = [
@@ -32,6 +33,7 @@ export const CATEGORIES = [
   { slug: Category.LCD_PANELS, label: "LCD Panels" },
   { slug: Category.PARTS, label: "Parts" },
   { slug: Category.CABLES, label: "Cables" },
+  { slug: Category.CHARGERS, label: "Chargers" },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]["slug"];

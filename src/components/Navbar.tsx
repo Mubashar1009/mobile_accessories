@@ -34,6 +34,7 @@ const navLinks = [
   { label: "LCD Panels", href: AppRoutes.LCD_PANELS },
   { label: "Parts", href: AppRoutes.PARTS },
   { label: "Cables", href: AppRoutes.CABLES },
+  { label: "Chargers", href: AppRoutes.CHARGERS },
 ];
 
 export function Navbar() {
@@ -82,7 +83,7 @@ export function Navbar() {
             <Button
               variant="ghost"
               size="icon"
-              className="lg:hidden text-muted-foreground hover:text-foreground h-9 w-9 shrink-0"
+              className="xl:hidden text-muted-foreground hover:text-foreground h-9 w-9 shrink-0"
               onClick={toggleMobileOpen}
               aria-label="Toggle menu"
             >
@@ -106,9 +107,9 @@ export function Navbar() {
           </Flex>
 
           {/* Desktop nav */}
-          <Box as="nav" className="hidden items-center gap-0.5 xl:gap-1 lg:flex">
+          <Box as="nav" className="hidden items-center gap-0.5 xl:flex">
             {navLinks.map((link) => (
-              <Link key={link.label} href={link.href} className="rounded-md px-2 xl:px-3 py-2 text-xs xl:text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-foreground whitespace-nowrap">
+              <Link key={link.label} href={link.href} className="rounded-md px-2 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-foreground whitespace-nowrap">
                 {link.label}
               </Link>
             ))}
@@ -272,7 +273,7 @@ export function Navbar() {
 
       {/* Mobile nav */}
       {mobileOpen && (
-        <Box className="border-b bg-background lg:hidden">
+        <Box className="border-b bg-background xl:hidden">
           <Box as="nav" className="flex flex-col px-4 py-2">
             {navLinks.map((link) => (
               <Link key={link.label} href={link.href} className="flex items-center justify-between rounded-md py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-foreground" onClick={() => setMobileOpen(false)}>

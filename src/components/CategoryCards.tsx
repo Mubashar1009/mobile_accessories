@@ -2,7 +2,7 @@
 
 import { ScrollReveal } from "@/components/ScrollReveal";
 import Link from "next/link";
-import { ArrowRight, Headphones, Speaker, Battery, Radio, MapPin, Tv, Cpu, Cable } from "lucide-react";
+import { ArrowRight, Headphones, Speaker, Battery, Radio, MapPin, Tv, Cpu, Cable, PlugZap } from "lucide-react";
 import { Box } from "@/components/ui/box";
 import { Flex } from "@/components/ui/flex";
 import { Grid } from "@/components/ui/grid";
@@ -18,6 +18,7 @@ const categories = [
   { name: "LCD Panels", count: "40+ Products", icon: Tv, href: "/lcd-panels", bg: "bg-amber-500", lightBg: "bg-amber-500/10", textColor: "text-amber-600" },
   { name: "Parts", count: "50+ Products", icon: Cpu, href: "/parts", bg: "bg-emerald-500", lightBg: "bg-emerald-500/10", textColor: "text-emerald-600" },
   { name: "Cables", count: "30+ Products", icon: Cable, href: "/cables", bg: "bg-indigo-500", lightBg: "bg-indigo-500/10", textColor: "text-indigo-600" },
+  { name: "Chargers", count: "Wall & DC Car Chargers", icon: PlugZap, href: "/chargers", bg: "bg-sky-500", lightBg: "bg-sky-500/10", textColor: "text-sky-600" },
 ];
 
 export function CategoryCards() {

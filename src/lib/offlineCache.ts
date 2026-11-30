@@ -239,4 +239,16 @@ export const DEMO_PRODUCTS: Product[] = [
     is_out_of_stock: false,
     created_at: new Date().toISOString(),
   },
+  {
+    id: "demo-12",
+    title: "Dual Port DC Car Charger",
+    description: "45 Watt Max | USB-C PD + USB-A | 12V-24V Input",
+    price: 1850,
+    original_price: 2499,
+    tag: "Fast Charging",
+    category: "chargers",
+    image_url: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500&q=80",
+    is_out_of_stock: false,
+    created_at: new Date().toISOString(),
+  },
 ];
